@@ -1,5 +1,8 @@
 # manuscript-tools
 
+[![PyPI](https://img.shields.io/pypi/v/manuscript-tools.svg)](https://pypi.org/project/manuscript-tools/)
+[![Python](https://img.shields.io/pypi/pyversions/manuscript-tools.svg)](https://pypi.org/project/manuscript-tools/)
+
 QA-Toolkit für deutschsprachige Markdown-Manuskripte. Validiert Style, bereinigt Encoding, konvertiert Anführungszeichen und misst Lesbarkeit.
 
 **[English version](README.md)** | **[Wiki](https://github.com/astrapi69/manuscript-tools/wiki)**
