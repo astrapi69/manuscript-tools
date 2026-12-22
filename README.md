@@ -1,5 +1,8 @@
 # manuscript-tools
 
+[![PyPI](https://img.shields.io/pypi/v/manuscript-tools.svg)](https://pypi.org/project/manuscript-tools/)
+[![Python](https://img.shields.io/pypi/pyversions/manuscript-tools.svg)](https://pypi.org/project/manuscript-tools/)
+
 A QA toolkit for German Markdown manuscripts. Validates style, sanitizes encoding, converts quotation marks, and measures readability.
 
 **[Deutsche Version](README.de.md)** | **[Wiki](https://github.com/astrapi69/manuscript-tools/wiki)**
