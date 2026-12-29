@@ -129,6 +129,14 @@ def test_no_invisible_chars_matches_what_the_sanitizer_removes(tmp_path: Path) -
         assert violations, f"{char!r} (U+{ord(char):04X}) not reported"
 
 
+def test_no_invisible_chars_reports_c1_controls(tmp_path: Path) -> None:
+    for codepoint in range(0x80, 0xA0):
+        text = f"A{chr(codepoint)}B\n"
+        violations = rule_no_invisible_chars(text, tmp_path / "c1.md")
+        assert len(violations) == 1, f"U+{codepoint:04X}"
+        assert f"U+{codepoint:04X}" in violations[0].message
+
+
 def test_no_invisible_chars_covers_the_cf_format_block(tmp_path: Path) -> None:
     """U+2060-206F is invisible in full and was missing entirely.
 
