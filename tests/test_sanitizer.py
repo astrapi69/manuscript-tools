@@ -39,6 +39,11 @@ def test_sanitize_text_strips_control_chars() -> None:
     assert "\x07" not in result
 
 
+def test_sanitize_text_removes_c1_controls_after_encoding_repair() -> None:
+    # ftfy can recover the apostrophe from 0x92, but 0x81 has no cp1252 mapping.
+    assert sanitize_text("L\x92au\x81tre\n") == "L\u2019autre\n"
+
+
 def test_sanitize_text_keeps_german_quotation_marks() -> None:
     """German quotation marks and the curly apostrophe survive sanitizing.
 
